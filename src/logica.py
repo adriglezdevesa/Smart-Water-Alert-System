@@ -71,7 +71,7 @@ def insertar_datos_prueba():
     vecinos.append(('T-002', 'TANQUE', 'Depósito Ourense', 'Concello', 'tanque'))
     # ----------------------------------------
 
-    # Aquí el código sigue exactamente igual que lo tenías:
+    # Insertar contadores y generar sus lecturas
     for v in vecinos:
         cursor.execute("INSERT INTO contadores VALUES (?, ?, ?, ?)", (v[0], v[1], v[2], v[3]))
 

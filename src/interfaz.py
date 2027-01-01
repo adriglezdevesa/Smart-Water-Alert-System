@@ -239,7 +239,7 @@ ctk.CTkButton(frame_botones_rapidos, text="❌ Ninguno", width=90, fg_color="gra
 frame_scroll = ctk.CTkScrollableFrame(frame_configuracion, width=500, height=200)
 frame_scroll.pack(pady=5)
 
-# OJO: Aquí llamamos a la nueva función en lugar de rellenar_casillas_pdf
+# Rellena las casillas del PDF
 actualizar_casillas_pdf() 
 
 # EL BOTÓN PRINCIPAL (Solo una vez)
